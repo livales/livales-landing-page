@@ -10,7 +10,7 @@ import ProductMark from "@/components/brand/ProductMark.astro";
 import ProductStack from "@/components/ProductStack.astro";
 import PhoneShot from "@/components/PhoneShot.astro";
 import TextLink from "@/components/TextLink.astro";
-import GooglePlayButton from "@/components/GooglePlayButton.astro";
+import StoreButtons from "@/components/StoreButtons.astro";
 
 interface Props {
   lang: Locale;
@@ -64,10 +64,15 @@ const field: Record<ProductKey, string> = {
               ))}
             </ul>
 
-            <div class="mt-10 flex flex-col items-start gap-5 sm:flex-row sm:items-center sm:gap-8">
+            <div
+              class={cn(
+                "mt-10 flex flex-col items-start",
+                key === "hl" ? "gap-6" : "gap-5 sm:flex-row sm:items-center sm:gap-8"
+              )}
+            >
               {key === "hl" ? (
                 <>
-                  <GooglePlayButton lang={lang} />{" "}
+                  <StoreButtons lang={lang} />{" "}
                   <TextLink href={url[lang]} newTabLabel={t("common.newTab")}>
                     {t("product.hl.cta")}
                   </TextLink>

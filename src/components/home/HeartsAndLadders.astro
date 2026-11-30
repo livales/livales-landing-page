@@ -4,11 +4,11 @@ import type { Locale } from "@/i18n/routes";
 import PhoneShot from "@/components/PhoneShot.astro";
 import TextLink from "@/components/TextLink.astro";
 import ProductMark from "@/components/brand/ProductMark.astro";
-import GooglePlayButton from "@/components/GooglePlayButton.astro";
+import StoreButtons from "@/components/StoreButtons.astro";
 
 /**
  * Soft rose field right after the hero: Hearts & Ladders, the app for couples,
- * is on Google Play for Android. Screenshots are real, copied from its site.
+ * is on the App Store and Google Play. Screenshots are real, copied from its site.
  */
 interface Props {
   lang: Locale;
@@ -35,8 +35,8 @@ const points = ["point1", "point2", "point3"];
           ))
         }
       </ul>
-      <div class="mt-10 flex flex-col items-start gap-5 sm:flex-row sm:items-center sm:gap-8">
-        <GooglePlayButton lang={lang} />{" "}
+      <div class="mt-10 flex flex-col items-start gap-6">
+        <StoreButtons lang={lang} />{" "}
         <TextLink href={HL_URL[lang]} newTabLabel={t("common.newTab")}>
           {t("product.hl.cta")}
         </TextLink>

@@ -137,13 +137,16 @@ export const organizationGraph = {
       "name": "Hearts & Ladders",
       "url": "https://heartsandladders.livales.com/",
       "applicationCategory": "GameApplication",
-      "operatingSystem": "Android",
+      "operatingSystem": "Android, iOS",
       "inLanguage": [
         "id",
         "en"
       ],
       "description": "Ular tangga untuk pasangan: lempar dadu, jawab pertanyaan dan tantangan, dan simpan jawabannya jadi kenangan. Main di satu HP atau dari jauh.",
-      "downloadUrl": "https://play.google.com/store/apps/details?id=com.livales.ulartanggacinta",
+      "downloadUrl": [
+        "https://apps.apple.com/app/hearts-ladders-couples-game/id6840037418",
+        "https://play.google.com/store/apps/details?id=com.livales.ulartanggacinta"
+      ],
       "offers": {
         "@type": "Offer",
         "price": "0",
