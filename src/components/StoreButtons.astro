@@ -1,0 +1,21 @@
+---
+import type { Locale } from "@/i18n/routes";
+import { cn } from "@/lib/utils";
+import AppStoreButton from "@/components/AppStoreButton.astro";
+import GooglePlayButton from "@/components/GooglePlayButton.astro";
+
+/** Hearts & Ladders' two download buttons (App Store, then Google Play), wrapping on narrow screens. */
+interface Props {
+  lang: Locale;
+  class?: string;
+  /** Extra classes for each button, e.g. a smaller size in the blog aside. */
+  buttonClass?: string;
+}
+
+const { lang, class: className, buttonClass } = Astro.props;
+---
+
+<div class={cn("flex flex-wrap items-center gap-3", className)}>
+  <AppStoreButton lang={lang} class={buttonClass} />{" "}
+  <GooglePlayButton lang={lang} class={buttonClass} />
+</div>
